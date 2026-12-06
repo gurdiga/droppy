@@ -1,4 +1,4 @@
-FROM node:alpine
+FROM node:26-alpine
 MAINTAINER silverwind
 
 # Copy files
